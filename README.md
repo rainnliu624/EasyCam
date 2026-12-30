@@ -19,18 +19,29 @@ EasyCam warns and leaves Roblox's camera active. Preset values are still being t
 
 ## Install
 
-1. Clone this repository and build the model with [Rojo](https://rojo.space):
+### Option 1: Download the model (recommended)
 
-   ```sh
-   rojo build default.project.json -o EasyCam.rbxm
+1. Download [EasyCam.rbxm](https://github.com/rainnliu624/EasyCam/releases/latest/download/EasyCam.rbxm)
+   from the [latest release](https://github.com/rainnliu624/EasyCam/releases/latest).
+2. Drag the file into Studio and put `EasyCam` in `ReplicatedStorage`.
+3. To start the camera when players join, add a LocalScript to
+   `StarterPlayer.StarterPlayerScripts`:
+
+   ```lua
+   require(game.ReplicatedStorage:WaitForChild("EasyCam")):Enable()
    ```
 
-2. Drag `EasyCam.rbxm` into Studio and put it in `ReplicatedStorage`.
-3. To start the camera when players join, copy
-   `bootstrap/EasyCamBootstrap.client.luau` into a LocalScript in
-   `StarterPlayer.StarterPlayerScripts`. Or call `EasyCam:Enable()` yourself.
+### Option 2: Rojo
 
-If you already use Rojo, point your project at `default.project.json` instead.
+Clone this repository and point your project at `default.project.json`, or build
+the model yourself:
+
+```sh
+rojo build default.project.json -o EasyCam.rbxm
+```
+
+`bootstrap/EasyCamBootstrap.client.luau` is a ready-made start script that also
+respects the `Enabled` setting.
 
 ### Project settings
 
