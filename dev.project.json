@@ -1,0 +1,45 @@
+{
+  "name": "EasyCamDev",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "EasyCam": { "$path": "default.project.json" },
+      "EasyCamConfig": { "$path": "tests/EasyCamConfig.luau" },
+      "EasyCamTests": { "$path": "tests/Cases" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "EasyCamBootstrap": { "$path": "bootstrap/EasyCamBootstrap.client.luau" },
+        "RunTests": { "$path": "tests/RunTests.client.luau" }
+      }
+    },
+    "Workspace": {
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [512, 16, 512],
+          "CFrame": { "CFrame": { "position": [0, -8, 0], "orientation": [[1, 0, 0], [0, 1, 0], [0, 0, 1]] } },
+          "Color": [0.357, 0.365, 0.376]
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [12, 1, 12],
+          "CFrame": { "CFrame": { "position": [0, 0.5, 0], "orientation": [[1, 0, 0], [0, 1, 0], [0, 0, 1]] } }
+        }
+      },
+      "Wall": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [30, 14, 1],
+          "CFrame": { "CFrame": { "position": [0, 7, -30], "orientation": [[1, 0, 0], [0, 1, 0], [0, 0, 1]] } }
+        }
+      }
+    }
+  }
+}
